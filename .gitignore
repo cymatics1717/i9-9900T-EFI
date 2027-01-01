@@ -1,0 +1,6 @@
+.DS_Store
+*.bak
+*.bak-*
+*.orig-backup-*
+AX210BTFix/build/
+**/*.o
